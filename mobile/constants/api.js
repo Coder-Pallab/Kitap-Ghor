@@ -1,0 +1,1 @@
+export const API_URL = "https://kitap-ghor-backend.onrender.com/api"
